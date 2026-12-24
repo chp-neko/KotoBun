@@ -2,9 +2,11 @@
 
 用本地视频学日语。先遮住字幕听一遍，遇到没听懂的句子，再点开字幕查词、收藏，之后回到原片复习。
 
-**[下载 Windows x64 内测版](https://github.com/chp-neko/KotoBun/releases)**
+[![下载 KotoBun 最新内测版 · Windows x64 便携版](docs/assets/download-windows.svg)](https://kotobun-updates.kotobun.workers.dev/windows/download)
 
-在版本页面的 **Assets** 中下载文件名以 `-win-x64.zip` 结尾的压缩包。完整解压后打开 `KotoBun\KotoBun.exe`。请保留解压后的目录结构，视频和备份另存到程序目录之外。
+[直接下载 Windows x64 完整包](https://kotobun-updates.kotobun.workers.dev/windows/download)　·　[版本说明与备用下载](https://github.com/chp-neko/KotoBun/releases)
+
+完整解压后打开 `KotoBun\KotoBun.exe`。请保留解压后的目录结构，视频和备份另存到程序目录之外。
 
 ## 第一次使用
 
