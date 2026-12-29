@@ -1,0 +1,13 @@
+name: 公开建议
+description: 公开讨论产品建议，请勿粘贴日志或私人资料
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本页面公开可见。诊断报告请从应用内的「设置 → 诊断与反馈」提交。
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望改进什么？
+    validations:
+      required: true

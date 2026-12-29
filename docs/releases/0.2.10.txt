@@ -1,0 +1,5 @@
+KotoBun 0.2.10 · Windows x64 内测版
+
+修复了 Windows 文件资源管理器中 KotoBun.exe 仍显示 Electron 默认图标的问题。不同缩放比例下现在都使用 KotoBun 的橙色兔子图标。
+
+如果任务栏上的旧快捷方式仍显示旧图标，可以取消固定，再从新版 KotoBun.exe 重新固定。

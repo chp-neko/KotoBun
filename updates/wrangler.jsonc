@@ -1,0 +1,10 @@
+{
+  "name": "kotobun-updates",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "RELEASE_REPO": "your-account/your-public-repo"
+  }
+}

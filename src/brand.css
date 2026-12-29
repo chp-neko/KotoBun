@@ -1,0 +1,37 @@
+.brand {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  color: var(--text, #23252b);
+  white-space: nowrap;
+}
+.brand-icon { display: block; width: 28px; height: 28px; }
+.brand-name {
+  display: block;
+  height: 18px;
+  aspect-ratio: 388 / 78;
+  background: currentColor;
+  mask: url('./assets/kotobun-wordmark.svg') center / contain no-repeat;
+}
+.brand-full { gap: 16px; }
+.brand-full .brand-icon { width: 64px; height: 64px; }
+.brand-full .brand-name { height: 35px; }
+.brand-caption {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted, #656b76);
+  font: 500 13px/1.4 "Segoe UI", "Microsoft YaHei", sans-serif;
+  letter-spacing: .06em;
+}
+.startup {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: var(--nav-bg, #fff);
+  -webkit-app-region: drag;
+}
+@media (max-width: 760px) {
+  .nav .brand-name { display: none; }
+}

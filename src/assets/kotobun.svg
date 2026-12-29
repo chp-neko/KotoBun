@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="KotoBun">
+  <rect width="128" height="128" rx="34" fill="#F04A2B"/>
+  <g fill="#FFF9E9">
+    <path d="M69 49C56 37 49 21 55 16c7-6 25 13 32 33Z"/>
+    <path d="M32 82c4-11 10-18 20-24-18-5-39-17-36-25 3-9 34-2 58 15 16-4 28 5 35 19 4 9 1 18-9 21-8 3-16 2-21 2-6 11-19 16-31 16H27c-8 0-10-6-5-10l14-10-4-4Z"/>
+    <path d="M14 67a5 5 0 0 1 5-5h22l-9 10H19a5 5 0 0 1-5-5Z"/>
+  </g>
+  <circle cx="86.5" cy="64.5" r="5.7" fill="#39241F"/>
+  <path d="m107.5 65.5-5.1 2.4 6.2 5.6c2.4-1.7 2.1-6.8-1.1-8Z" fill="#39241F"/>
+  <path d="M65 75h10" stroke="#FF9E82" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="101" cy="102" r="7.4" fill="#FFDE50"/>
+</svg>
