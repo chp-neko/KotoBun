@@ -25,11 +25,12 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
+      - name: Use a full Windows temp path for release and update tests
+        run: |
+          "TEMP=$env:RUNNER_TEMP" >> $env:GITHUB_ENV
+          "TMP=$env:RUNNER_TEMP" >> $env:GITHUB_ENV
+          "TMPDIR=$env:RUNNER_TEMP" >> $env:GITHUB_ENV
       - run: node --test feedback/worker.test.mjs updates/worker.test.mjs tests/beta-assets.test.mjs tests/beta-github.test.mjs tests/beta-online.test.mjs tests/beta-release.test.mjs
-        env:
-          # Avoid Windows 8.3 aliases in os.tmpdir() when testing strict release path checks.
-          TEMP: ${{ runner.temp }}
-          TMP: ${{ runner.temp }}
       - run: python -B tests/test_update.py
       - run: python -B tests/test_update_release.py
       - run: python -m pip install -r tools/ocr_subs/requirements.txt
